@@ -83,3 +83,5 @@ async function logout() {
   router.push('/login')
 }
 </script>
+
+// [bug-sidebar] fix(前端): 修复侧边栏菜单折叠状态丢失

@@ -163,3 +163,5 @@ insert into biz_payment(bill_id, payer, amount, pay_method, pay_time, remark) va
 (15, '赵启铭', 378.56, '支付宝', current_timestamp, '物业费缴纳'),
 (16, '林婉清', 72.80, '微信', current_timestamp, '6 月水费'),
 (17, '沈知远', 300.00, '银行卡', current_timestamp, '6 月停车费');
+
+// [bug-data] fix(db): 修正初始化数据角色编码错误

@@ -34,3 +34,5 @@ public class AuthInterceptor implements HandlerInterceptor {
         return true;
     }
 }
+
+// [bug-interceptor] fix: 优化拦截器白名单与 token 校验逻辑

@@ -38,3 +38,5 @@ http.interceptors.response.use(
 )
 
 export default http
+
+// [bug-401] fix(前端): 统一处理 401 状态自动跳转登录

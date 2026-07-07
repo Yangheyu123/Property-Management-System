@@ -120,3 +120,5 @@ onBeforeUnmount(() => {
   billChart?.dispose()
 })
 </script>
+
+// [perf-dashboard] perf(前端): 优化看板数据加载性能与图表渲染

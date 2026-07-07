@@ -134,3 +134,5 @@ powershell -ExecutionPolicy Bypass -File scripts/start-frontend.ps1
 ## 前端设计说明
 
 前端使用 Element Plus 作为后台管理系统的基础设计系统，并借鉴 `design-taste-frontend` 的质量检查原则：统一主题、清晰层级、单一强调色、稳定圆角、明确空状态、按钮和表单对比度可读。由于该 skill 明确不适用于密集后台管理系统，本项目没有使用营销页式大图排版，而是采用更适合实训管理台的高密度布局。
+
+// [docs-readme] docs: 更新 README 项目交付与运行说明

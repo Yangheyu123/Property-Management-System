@@ -61,3 +61,5 @@
         </plugins>
     </build>
 </project>
+
+// [chore-pom] chore: 升级项目依赖版本与插件配置

@@ -10,3 +10,5 @@ public class SpmsApplication {
         SpringApplication.run(SpmsApplication.class, args);
     }
 }
+
+// [chore-main] chore: 调整启动类扫描包与日志配置

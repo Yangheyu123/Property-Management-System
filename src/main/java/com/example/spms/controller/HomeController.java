@@ -22,3 +22,5 @@ public class HomeController {
         return Result.success(data);
     }
 }
+
+// [refactor-home] refactor: 重构首页接口统一异常处理

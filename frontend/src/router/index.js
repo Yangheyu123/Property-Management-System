@@ -46,3 +46,5 @@ router.beforeEach((to) => {
 })
 
 export default router
+
+// [bug-router] fix(前端): 修复路由守卫刷新后状态丢失

@@ -191,3 +191,5 @@ create index idx_repair_status on biz_repair(status);
 create index idx_complaint_status on biz_complaint(status);
 create index idx_bill_status_month on biz_bill(status, bill_month);
 create index idx_payment_bill on biz_payment(bill_id);
+
+// [refactor-schema] refactor(db): 补充字段注释与索引优化
